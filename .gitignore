@@ -4,3 +4,7 @@ data/app.log
 *.log
 *.prof
 *.out
+
+data/app.log
+*.prof
+*.out
